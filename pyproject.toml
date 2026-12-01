@@ -1,10 +1,11 @@
 [project]
 name = "safedoc-ai-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "Privacy First AI Research and Document Agent with PII Redaction, RAG and Web Search"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "chromadb>=1.5.9",
     "duckduckgo-search>=8.1.1",
     "langchain>=1.5.2",
     "langchain-community>=0.4.2",
@@ -31,4 +32,6 @@ dev = [
 
 [tool.ruff]
 line_length = 88
+
+[tool.ruff.lint]
 select = ["E", "F", "I"]
